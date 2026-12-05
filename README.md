@@ -31,5 +31,5 @@ Cochin University College of Engineering | 2026
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** Your LinkedIn profile URL
+- **LinkedIn:** www.linkedin.com/in/christafer-santhosh
 - **GitHub:** https://github.com/christafersanthosh
